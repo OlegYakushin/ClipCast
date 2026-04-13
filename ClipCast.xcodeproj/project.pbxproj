@@ -1,0 +1,724 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8B3997D22E5CA8590045EC91 /* ReplayKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8B3997D12E5CA8590045EC91 /* ReplayKit.framework */; };
+		8B3997DC2E5CA8590045EC91 /* ReplayKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8B3997D12E5CA8590045EC91 /* ReplayKit.framework */; };
+		8B3997DE2E5CA8590045EC91 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8B3997DD2E5CA8590045EC91 /* UIKit.framework */; };
+		8B3997E52E5CA8590045EC91 /* ScreenRecoerderBroadcastSetupUI.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8B3997DB2E5CA8590045EC91 /* ScreenRecoerderBroadcastSetupUI.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8B3997E82E5CA8590045EC91 /* ScreenRecoerderBroadcast.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8B3997CF2E5CA8590045EC91 /* ScreenRecoerderBroadcast.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8B3998082E5CCFED0045EC91 /* AppsFlyerLib in Frameworks */ = {isa = PBXBuildFile; productRef = 8B3998072E5CCFED0045EC91 /* AppsFlyerLib */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8B3997E32E5CA8590045EC91 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8B3997422E5C62C30045EC91 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8B3997DA2E5CA8590045EC91;
+			remoteInfo = ScreenRecoerderBroadcastSetupUI;
+		};
+		8B3997E62E5CA8590045EC91 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8B3997422E5C62C30045EC91 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8B3997CE2E5CA8590045EC91;
+			remoteInfo = ScreenRecoerderBroadcast;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		8B3997F12E5CA8590045EC91 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				8B3997E82E5CA8590045EC91 /* ScreenRecoerderBroadcast.appex in Embed Foundation Extensions */,
+				8B3997E52E5CA8590045EC91 /* ScreenRecoerderBroadcastSetupUI.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		8B39974A2E5C62C30045EC91 /* ClipCast.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClipCast.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8B3997CF2E5CA8590045EC91 /* ScreenRecoerderBroadcast.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ScreenRecoerderBroadcast.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		8B3997D12E5CA8590045EC91 /* ReplayKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ReplayKit.framework; path = System/Library/Frameworks/ReplayKit.framework; sourceTree = SDKROOT; };
+		8B3997DB2E5CA8590045EC91 /* ScreenRecoerderBroadcastSetupUI.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ScreenRecoerderBroadcastSetupUI.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		8B3997DD2E5CA8590045EC91 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		8B3997C52E5C68580045EC91 /* Exceptions for "ClipCast" folder in "ClipCast" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 8B3997492E5C62C30045EC91 /* ClipCast */;
+		};
+		8B3997EC2E5CA8590045EC91 /* Exceptions for "ScreenRecoerderBroadcastSetupUI" folder in "ScreenRecoerderBroadcastSetupUI" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 8B3997DA2E5CA8590045EC91 /* ScreenRecoerderBroadcastSetupUI */;
+		};
+		8B3997F02E5CA8590045EC91 /* Exceptions for "ScreenRecoerderBroadcast" folder in "ScreenRecoerderBroadcast" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 8B3997CE2E5CA8590045EC91 /* ScreenRecoerderBroadcast */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		8B39974C2E5C62C30045EC91 /* ClipCast */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8B3997C52E5C68580045EC91 /* Exceptions for "ClipCast" folder in "ClipCast" target */,
+			);
+			path = ClipCast;
+			sourceTree = "<group>";
+		};
+		8B3997D32E5CA8590045EC91 /* ScreenRecoerderBroadcast */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8B3997F02E5CA8590045EC91 /* Exceptions for "ScreenRecoerderBroadcast" folder in "ScreenRecoerderBroadcast" target */,
+			);
+			path = ScreenRecoerderBroadcast;
+			sourceTree = "<group>";
+		};
+		8B3997DF2E5CA8590045EC91 /* ScreenRecoerderBroadcastSetupUI */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8B3997EC2E5CA8590045EC91 /* Exceptions for "ScreenRecoerderBroadcastSetupUI" folder in "ScreenRecoerderBroadcastSetupUI" target */,
+			);
+			path = ScreenRecoerderBroadcastSetupUI;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8B3997472E5C62C30045EC91 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8B3998082E5CCFED0045EC91 /* AppsFlyerLib in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8B3997CC2E5CA8590045EC91 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8B3997D22E5CA8590045EC91 /* ReplayKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8B3997D82E5CA8590045EC91 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8B3997DC2E5CA8590045EC91 /* ReplayKit.framework in Frameworks */,
+				8B3997DE2E5CA8590045EC91 /* UIKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		8B3997412E5C62C30045EC91 = {
+			isa = PBXGroup;
+			children = (
+				8B39974C2E5C62C30045EC91 /* ClipCast */,
+				8B3997D32E5CA8590045EC91 /* ScreenRecoerderBroadcast */,
+				8B3997DF2E5CA8590045EC91 /* ScreenRecoerderBroadcastSetupUI */,
+				8B3997D02E5CA8590045EC91 /* Frameworks */,
+				8B39974B2E5C62C30045EC91 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8B39974B2E5C62C30045EC91 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8B39974A2E5C62C30045EC91 /* ClipCast.app */,
+				8B3997CF2E5CA8590045EC91 /* ScreenRecoerderBroadcast.appex */,
+				8B3997DB2E5CA8590045EC91 /* ScreenRecoerderBroadcastSetupUI.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8B3997D02E5CA8590045EC91 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8B3997D12E5CA8590045EC91 /* ReplayKit.framework */,
+				8B3997DD2E5CA8590045EC91 /* UIKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8B3997492E5C62C30045EC91 /* ClipCast */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8B3997552E5C62C40045EC91 /* Build configuration list for PBXNativeTarget "ClipCast" */;
+			buildPhases = (
+				8B3997462E5C62C30045EC91 /* Sources */,
+				8B3997472E5C62C30045EC91 /* Frameworks */,
+				8B3997482E5C62C30045EC91 /* Resources */,
+				8B3997F12E5CA8590045EC91 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8B3997E42E5CA8590045EC91 /* PBXTargetDependency */,
+				8B3997E72E5CA8590045EC91 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				8B39974C2E5C62C30045EC91 /* ClipCast */,
+			);
+			name = ClipCast;
+			packageProductDependencies = (
+				8B3998072E5CCFED0045EC91 /* AppsFlyerLib */,
+			);
+			productName = ClipCast;
+			productReference = 8B39974A2E5C62C30045EC91 /* ClipCast.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8B3997CE2E5CA8590045EC91 /* ScreenRecoerderBroadcast */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8B3997ED2E5CA8590045EC91 /* Build configuration list for PBXNativeTarget "ScreenRecoerderBroadcast" */;
+			buildPhases = (
+				8B3997CB2E5CA8590045EC91 /* Sources */,
+				8B3997CC2E5CA8590045EC91 /* Frameworks */,
+				8B3997CD2E5CA8590045EC91 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				8B3997D32E5CA8590045EC91 /* ScreenRecoerderBroadcast */,
+			);
+			name = ScreenRecoerderBroadcast;
+			packageProductDependencies = (
+			);
+			productName = ScreenRecoerderBroadcast;
+			productReference = 8B3997CF2E5CA8590045EC91 /* ScreenRecoerderBroadcast.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		8B3997DA2E5CA8590045EC91 /* ScreenRecoerderBroadcastSetupUI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8B3997E92E5CA8590045EC91 /* Build configuration list for PBXNativeTarget "ScreenRecoerderBroadcastSetupUI" */;
+			buildPhases = (
+				8B3997D72E5CA8590045EC91 /* Sources */,
+				8B3997D82E5CA8590045EC91 /* Frameworks */,
+				8B3997D92E5CA8590045EC91 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				8B3997DF2E5CA8590045EC91 /* ScreenRecoerderBroadcastSetupUI */,
+			);
+			name = ScreenRecoerderBroadcastSetupUI;
+			packageProductDependencies = (
+			);
+			productName = ScreenRecoerderBroadcastSetupUI;
+			productReference = 8B3997DB2E5CA8590045EC91 /* ScreenRecoerderBroadcastSetupUI.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8B3997422E5C62C30045EC91 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					8B3997492E5C62C30045EC91 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					8B3997CE2E5CA8590045EC91 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					8B3997DA2E5CA8590045EC91 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = 8B3997452E5C62C30045EC91 /* Build configuration list for PBXProject "ClipCast" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8B3997412E5C62C30045EC91;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				8B3998062E5CCFED0045EC91 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8B39974B2E5C62C30045EC91 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8B3997492E5C62C30045EC91 /* ClipCast */,
+				8B3997CE2E5CA8590045EC91 /* ScreenRecoerderBroadcast */,
+				8B3997DA2E5CA8590045EC91 /* ScreenRecoerderBroadcastSetupUI */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8B3997482E5C62C30045EC91 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8B3997CD2E5CA8590045EC91 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8B3997D92E5CA8590045EC91 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8B3997462E5C62C30045EC91 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8B3997CB2E5CA8590045EC91 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8B3997D72E5CA8590045EC91 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8B3997E42E5CA8590045EC91 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8B3997DA2E5CA8590045EC91 /* ScreenRecoerderBroadcastSetupUI */;
+			targetProxy = 8B3997E32E5CA8590045EC91 /* PBXContainerItemProxy */;
+		};
+		8B3997E72E5CA8590045EC91 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8B3997CE2E5CA8590045EC91 /* ScreenRecoerderBroadcast */;
+			targetProxy = 8B3997E62E5CA8590045EC91 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		8B3997532E5C62C40045EC91 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 9NYCJV4J3K;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8B3997542E5C62C40045EC91 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 9NYCJV4J3K;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8B3997562E5C62C40045EC91 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ClipCast/ClipCast.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ClipCast/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "ClipCast Recorder";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Camera access is required to record reactions";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Microphone access is required to record sound";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your data will be used to measure advertising efficiency.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen2.storyboard;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.3;
+				PRODUCT_BUNDLE_IDENTIFIER = stephen.screenrecorder.com;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8B3997572E5C62C40045EC91 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ClipCast/ClipCast.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ClipCast/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "ClipCast Recorder";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Camera access is required to record reactions";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Microphone access is required to record sound";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your data will be used to measure advertising efficiency.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen2.storyboard;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.3;
+				PRODUCT_BUNDLE_IDENTIFIER = stephen.screenrecorder.com;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		8B3997EA2E5CA8590045EC91 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ScreenRecoerderBroadcastSetupUI/ScreenRecoerderBroadcastSetupUI.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ScreenRecoerderBroadcastSetupUI/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ScreenRecoerderBroadcastSetupUI;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = stephen.screenrecorder.com.ScreenRecoerderBroadcastSetupUI;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8B3997EB2E5CA8590045EC91 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ScreenRecoerderBroadcastSetupUI/ScreenRecoerderBroadcastSetupUI.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ScreenRecoerderBroadcastSetupUI/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ScreenRecoerderBroadcastSetupUI;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = stephen.screenrecorder.com.ScreenRecoerderBroadcastSetupUI;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8B3997EE2E5CA8590045EC91 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ScreenRecoerderBroadcast/ScreenRecoerderBroadcast.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ScreenRecoerderBroadcast/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ScreenRecoerderBroadcast;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = stephen.screenrecorder.com.ScreenRecoerderBroadcast;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8B3997EF2E5CA8590045EC91 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ScreenRecoerderBroadcast/ScreenRecoerderBroadcast.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ScreenRecoerderBroadcast/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ScreenRecoerderBroadcast;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = stephen.screenrecorder.com.ScreenRecoerderBroadcast;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8B3997452E5C62C30045EC91 /* Build configuration list for PBXProject "ClipCast" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8B3997532E5C62C40045EC91 /* Debug */,
+				8B3997542E5C62C40045EC91 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8B3997552E5C62C40045EC91 /* Build configuration list for PBXNativeTarget "ClipCast" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8B3997562E5C62C40045EC91 /* Debug */,
+				8B3997572E5C62C40045EC91 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8B3997E92E5CA8590045EC91 /* Build configuration list for PBXNativeTarget "ScreenRecoerderBroadcastSetupUI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8B3997EA2E5CA8590045EC91 /* Debug */,
+				8B3997EB2E5CA8590045EC91 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8B3997ED2E5CA8590045EC91 /* Build configuration list for PBXNativeTarget "ScreenRecoerderBroadcast" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8B3997EE2E5CA8590045EC91 /* Debug */,
+				8B3997EF2E5CA8590045EC91 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8B3998062E5CCFED0045EC91 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppsFlyerSDK/AppsFlyerFramework";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.17.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8B3998072E5CCFED0045EC91 /* AppsFlyerLib */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8B3998062E5CCFED0045EC91 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */;
+			productName = AppsFlyerLib;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 8B3997422E5C62C30045EC91 /* Project object */;
+}

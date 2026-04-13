@@ -1,0 +1,15 @@
+{
+  "originHash" : "c15867ca312dd2ffc435a242a5aefbb6edb45b98ff5302ffa3094de19b5522c8",
+  "pins" : [
+    {
+      "identity" : "appsflyerframework",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppsFlyerSDK/AppsFlyerFramework",
+      "state" : {
+        "revision" : "08fa1746dad0915cb336b458e4d6e8e06c2e47f7",
+        "version" : "6.17.3"
+      }
+    }
+  ],
+  "version" : 3
+}
