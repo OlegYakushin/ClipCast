@@ -35,21 +35,6 @@ This repository is prepared as a portfolio-ready project with cleaned navigation
 - `ScreenRecoerderBroadcastSetupUI/` - setup extension UI
 - `ClipCast.xcodeproj` - Xcode project
 
-## Run In Xcode
-
-1. Open `/Library/XCODEprojects/ARCHIVE/ScreenRecorder/ClipCast.xcodeproj`
-2. Select scheme `ClipCast`
-3. Build and run on iPhone Simulator (or device)
-
-## Build From CLI
-
-```bash
-xcodebuild -project '/Library/XCODEprojects/ARCHIVE/ScreenRecorder/ClipCast.xcodeproj' \
-  -scheme 'ClipCast' \
-  -destination 'generic/platform=iOS Simulator' \
-  CODE_SIGNING_ALLOWED=NO build
-```
-
 ## Notes
 
 - App Group and bundle identifiers are currently kept from the original source project.
